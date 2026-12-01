@@ -1,6 +1,6 @@
 module advent-of-code-go
 
-go 1.21
+go 1.27
 
 require github.com/mowshon/iterium v1.0.0
 

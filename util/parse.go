@@ -3,6 +3,7 @@ package util
 import (
 	"bufio"
 	"os"
+	fp "path/filepath"
 	"strconv"
 	"strings"
 )
@@ -11,7 +12,11 @@ const InputFileEasy = "easy.txt"
 const InputFileFull = "full.txt"
 
 func ReadStringList(filepath string) ([]string, error) {
-	file, err := os.Open(filepath)
+	p, err := fp.Abs(filepath)
+	if err != nil {
+		return nil, err
+	}
+	file, err := os.Open(p)
 	if err != nil {
 		return nil, err
 	}
@@ -27,7 +32,11 @@ func ReadStringList(filepath string) ([]string, error) {
 }
 
 func ReadMatrix(filepath string) ([][]int, error) {
-	file, err := os.Open(filepath)
+	p, err := fp.Abs(filepath)
+	if err != nil {
+		return nil, err
+	}
+	file, err := os.Open(p)
 	if err != nil {
 		return nil, err
 	}
@@ -51,7 +60,11 @@ func ReadMatrix(filepath string) ([][]int, error) {
 }
 
 func ReadMatrixString(filepath string) ([][]string, error) {
-	file, err := os.Open(filepath)
+	p, err := fp.Abs(filepath)
+	if err != nil {
+		return nil, err
+	}
+	file, err := os.Open(p)
 	if err != nil {
 		return nil, err
 	}
@@ -71,7 +84,11 @@ func ReadMatrixString(filepath string) ([][]string, error) {
 }
 
 func ReadRuneGrid(filepath string) ([][]rune, error) {
-	file, err := os.Open(filepath)
+	p, err := fp.Abs(filepath)
+	if err != nil {
+		return nil, err
+	}
+	file, err := os.Open(p)
 	if err != nil {
 		return nil, err
 	}
