@@ -1,14 +1,14 @@
 package main
 
 import (
-	"advent-of-code-go/2026/day1"
+	"advent-of-code-go/2026/day2"
 	"fmt"
 )
 
 func main() {
 	fmt.Println("Calculating solution for...")
 
-	day, res, err := day1.Solve(true)
+	day, res, err := day2.Solve(true)
 
 	fmt.Println("---> ", day, " <---")
 	fmt.Println()
